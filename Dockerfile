@@ -1,5 +1,6 @@
-FROM alpine:3.24
-LABEL maintainer="jeff@moresbymedia.com"
+FROM alpine:3.25
+LABEL maintainer="leo@moresbymedia.com"
+LABEL org.opencontainers.image.version="v1.1.2"
 
 RUN set -x \
 	&& adduser -u 82 -D -S -G www-data www-data
